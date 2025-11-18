@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🏁 Ranking Mensual Strava</title>
+    <style>
+      body {
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+        background: linear-gradient(135deg, #e0f7fa, #fce4ec);
+        color: #333;
+        margin: 0;
+        padding: 20px;
+      }
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 10px;
+      }
+      #status {
+        text-align: center;
+        margin-top: 20px;
+        font-size: 1.1rem;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        margin: 20px 0;
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      }
+      th,
+      td {
+        padding: 12px 14px;
+        text-align: left;
+        font-size: 0.95rem;
+        border-bottom: 1px solid #eef2f6;
+      }
+      th {
+        background-color: #1a73e8;
+        color: #fff;
+        font-weight: 600;
+      }
+      tr:nth-child(even) {
+        background-color: #fbfcfe;
+      }
+      .rank-cell {
+        width: 90px;
+        font-weight: 600;
+      }
+      .medalla {
+        font-size: 1.2em;
+        margin-right: 8px;
+      }
+      .controls {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        margin: 10px 0;
+      }
+      .btn {
+        background: linear-gradient(90deg, #1a73e8, #34c759);
+        color: #fff;
+        padding: 8px 12px;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+        transition: opacity 0.2s ease;
+      }
+      .btn:hover {
+        opacity: 0.85;
+      }
+      .small {
+        font-size: 0.85rem;
+        color: #6b7280;
+      }
+      @media (max-width: 700px) {
+        th,
+        td {
+          padding: 10px;
+          font-size: 0.85rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ⚙️ Aquí React montará la app -->
+    <div id="root"></div>
+
+    <!-- SDK y scripts originales (solo si los necesitas fuera de React) -->
+    <script>
+      console.log("✅ HTML base cargado correctamente (React + ranking con XP)");
+    </script>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+{
+  "updated_at": "2025-11-18T22:00:04.170Z",
+  "ranking": [
+    {
+      "athlete": "Juan",
+      "distance_km": 796.87,
+      "xp": 1499,
+      "last_activity": {
+        "km": 8.63,
+        "xp": 43,
+        "type": "trailrun"
+      }
+    },
+    {
+      "athlete": "Manuel",
+      "distance_km": 1075.37,
+      "xp": 1217,
+      "last_activity": {
+        "km": 47.75,
+        "xp": 48,
+        "type": "ride"
+      }
+    },
+    {
+      "athlete": "Jose",
+      "distance_km": 989.77,
+      "xp": 1180,
+      "last_activity": {
+        "km": 0,
+        "xp": 0,
+        "type": "weighttraining"
+      }
+    },
+    {
+      "athlete": "Emilio",
+      "distance_km": 349.42,
+      "xp": 896,
+      "last_activity": {
+        "km": 10.4,
+        "xp": 52,
+        "type": "run"
+      }
+    },
+    {
+      "athlete": "Juan Antonio",
+      "distance_km": 221.41,
+      "xp": 815,
+      "last_activity": {
+        "km": 24.04,
+        "xp": 120,
+        "type": "trailrun"
+      }
+    },
+    {
+      "athlete": "Javier Fernan",
+      "distance_km": 485.21,
+      "xp": 717,
+      "last_activity": {
+        "km": 23.8,
+        "xp": 48,
+        "type": "mountainbikeride"
+      }
+    },
+    {
+      "athlete": "Ángel",
+      "distance_km": 405.98,
+      "xp": 652,
+      "last_activity": {
+        "km": 30.12,
+        "xp": 30,
+        "type": "ride"
+      }
+    },
+    {
+      "athlete": "Jesus",
+      "distance_km": 456.97,
+      "xp": 481,
+      "last_activity": {
+        "km": 51.3,
+        "xp": 51,
+        "type": "ride"
+      }
+    },
+    {
+      "athlete": "Francisco Javier",
+      "distance_km": 155.75,
+      "xp": 375,
+      "last_activity": {
+        "km": 34.16,
+        "xp": 68,
+        "type": "mountainbikeride"
+      }
+    },
+    {
+      "athlete": "Antonio",
+      "distance_km": 112.87,
+      "xp": 113,
+      "last_activity": {
+        "km": 0,
+        "xp": 0,
+        "type": "ride"
+      }
+    }
+  ]
+}
